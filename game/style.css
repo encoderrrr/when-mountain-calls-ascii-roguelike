@@ -1,0 +1,16 @@
+/* style.css — the page around the canvas: a dark trailhead at night. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: #0a0f16;
+}
+body {
+  display: grid; place-items: center;
+  font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto;
+  background: #0d1420;
+  outline: none;
+}
